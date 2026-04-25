@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+
+## SQLite
+*.db
+*.db-shm
+*.db-wal
+
+## VS / Rider
+.vs/
+.idea/
+*.suo
+
+## Environment
+appsettings.Development.json
