@@ -1,0 +1,42 @@
+@today = {{$datetime "YYYY-MM-DD"}}
+GET http://localhost:5132/health
+
+###
+
+GET http://localhost:5132/cakes
+
+###
+
+GET http://localhost:5132/caketypes
+
+###
+
+GET http://localhost:5132/cakes/1
+
+###
+
+POST http://localhost:5132/cakes
+Content-Type: application/json
+
+{
+  "name": "Torciczek",
+  "cakeTypeId": 3,
+  "price": 30.00,
+  "releaseDate": "{{today}}"
+}
+
+###
+
+PUT http://localhost:5132/cakes/3
+Content-Type: application/json
+
+{
+  "name": "Vanilla Cake!",
+  "cakeTypeId": 2,
+  "price": 34.00,
+  "releaseDate": "{{today}}"
+}
+
+### 
+
+DELETE http://localhost:5132/cakes/1
