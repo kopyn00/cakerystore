@@ -1,10 +1,10 @@
 # CakeryStore
 
-A cake store management system — built in stages.
+A cake store management system.
 
 ## Stage 1 – API
 
-REST API for managing a cake store — built with ASP.NET Core Minimal APIs and SQLite.
+REST API for managing a cake store (built with ASP.NET Core Minimal APIs and SQLite).
 Intended to power a website storefront.
 
 ## Tech Stack
